@@ -1,0 +1,142 @@
+{
+  "source": "https://ccdeck.com",
+  "methodology": "https://ccdeck.com/methodology/",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "last_changed_utc": "2026-12-16T21:49:38Z",
+  "datasets": [
+    {
+      "file": "airport-lounge-and-tsa-precheck-credits.csv",
+      "path": "data/airport-lounge-and-tsa-precheck-credits.csv",
+      "source_url": "https://ccdeck.com/data/airport-lounge-and-tsa-precheck-credits.csv",
+      "guide_url": "https://ccdeck.com/guides/credit-card-airport-lounge-and-tsa-precheck-credits/",
+      "rows": 68,
+      "columns": [
+        "dataset_section",
+        "slug",
+        "card_name",
+        "issuer",
+        "card_type",
+        "annual_fee_usd",
+        "networks_or_credit_title",
+        "credit_amount_usd",
+        "visit_limits",
+        "includes_nexus",
+        "includes_clear",
+        "policy_or_terms_summary",
+        "ccdeck_url"
+      ],
+      "sha256": "a7856d298ec3168e65556c217d31dd6ccc90f3041715cdbe6de22549add95719"
+    },
+    {
+      "file": "authorized-user-reporting-by-bank.csv",
+      "path": "data/authorized-user-reporting-by-bank.csv",
+      "source_url": "https://ccdeck.com/data/authorized-user-reporting-by-bank.csv",
+      "guide_url": "https://ccdeck.com/guides/authorized-user-credit-reporting-by-bank/",
+      "rows": 28,
+      "columns": [
+        "issuer_slug",
+        "issuer_name",
+        "cards_tracked",
+        "policy_code",
+        "policy_label",
+        "free_au_cards",
+        "paid_au_examples",
+        "policy_notes",
+        "ccdeck_issuer_url",
+        "source_url"
+      ],
+      "sha256": "f9b8549cdc13b566d44c5939c6c7c70efcac9af50b38e4ebcbc444f1ff563926"
+    },
+    {
+      "file": "elevated-credit-card-welcome-offers.csv",
+      "path": "data/elevated-credit-card-welcome-offers.csv",
+      "source_url": "https://ccdeck.com/data/elevated-credit-card-welcome-offers.csv",
+      "guide_url": "https://ccdeck.com/guides/elevated-credit-card-welcome-offers/",
+      "rows": 43,
+      "columns": [
+        "slug",
+        "card_name",
+        "issuer",
+        "segment",
+        "annual_fee_usd",
+        "annual_fee_waived_first_year",
+        "bonus_amount",
+        "bonus_currency",
+        "spend_requirement_usd",
+        "window_months",
+        "estimated_bonus_value_usd",
+        "first_year_net_usd",
+        "offer_notes",
+        "ccdeck_url",
+        "issuer_product_url"
+      ],
+      "sha256": "fea70319d87703e398048dab6d5371872e56fdac600b1c56227834c4e6c4892f"
+    },
+    {
+      "file": "eligibility-and-prequalification-by-bank.csv",
+      "path": "data/eligibility-and-prequalification-by-bank.csv",
+      "source_url": "https://ccdeck.com/data/eligibility-and-prequalification-by-bank.csv",
+      "guide_url": "https://ccdeck.com/guides/credit-card-eligibility-and-prequalification-by-bank/",
+      "rows": 135,
+      "columns": [
+        "slug",
+        "card_name",
+        "issuer",
+        "annual_fee_usd",
+        "prequal_method",
+        "credit_score_band",
+        "welcome_bonus_eligibility_disclosure",
+        "ccdeck_url",
+        "issuer_source_url"
+      ],
+      "sha256": "4d11a280cfebed4829f06ccd687837c2a128045fdc853aa3dc2930c9bbf24647"
+    },
+    {
+      "file": "rental-car-and-cell-phone-protection.csv",
+      "path": "data/rental-car-and-cell-phone-protection.csv",
+      "source_url": "https://ccdeck.com/data/rental-car-and-cell-phone-protection.csv",
+      "guide_url": "https://ccdeck.com/guides/credit-card-rental-car-insurance-and-cell-phone-protection/",
+      "rows": 166,
+      "columns": [
+        "protection_type",
+        "slug",
+        "card_name",
+        "issuer",
+        "annual_fee_usd",
+        "coverage_tier",
+        "claim_or_incident_cap_usd",
+        "deductible_usd",
+        "claims_per_year",
+        "notes",
+        "ccdeck_url"
+      ],
+      "sha256": "7c942a4cf78c76e52488780780048247461522d2c5a3c5d8f85be7b85b8ac28f"
+    },
+    {
+      "file": "us-credit-card-apr-fee-index-2026.csv",
+      "path": "data/us-credit-card-apr-fee-index-2026.csv",
+      "source_url": "https://ccdeck.com/data/us-credit-card-apr-fee-index-2026.csv",
+      "guide_url": "https://ccdeck.com/guides/us-credit-card-apr-fee-index-2026/",
+      "rows": 224,
+      "columns": [
+        "slug",
+        "card_name",
+        "issuer",
+        "card_type",
+        "annual_fee_usd",
+        "apr_purchase_min_pct",
+        "apr_purchase_max_pct",
+        "foreign_transaction_fee_pct",
+        "prequal_method",
+        "has_lounge_access",
+        "credit_score_band",
+        "data_current_as_of",
+        "ccdeck_url",
+        "issuer_product_url",
+        "issuer_pricing_terms_url"
+      ],
+      "sha256": "db695b5e36928365113b51a4b3826cdbabf90310b5cd86600d59b2281578f18d"
+    }
+  ]
+}

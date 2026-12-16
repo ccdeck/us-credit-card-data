@@ -1,0 +1,183 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-credit-card-data",
+  "title": "U.S. Credit Card Terms, Fees, and Benefits Datasets",
+  "description": "Structured CSV datasets of U.S. credit card APRs, annual fees, foreign transaction fees, authorized-user credit bureau reporting policies, airport lounge access and trusted-traveler credits, elevated welcome offers, pre-qualification methods, and rental-car and cell-phone protections sourced from card provider disclosures and maintained at ccdeck.com.",
+  "homepage": "https://ccdeck.com/guides/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ccdeck",
+      "path": "https://ccdeck.com"
+    }
+  ],
+  "keywords": [
+    "credit cards",
+    "personal finance",
+    "apr",
+    "annual fees",
+    "us banking",
+    "schumer box",
+    "open data",
+    "csv"
+  ],
+  "resources": [
+    {
+      "name": "us-credit-card-apr-fee-index-2026",
+      "title": "U.S. Credit Card APR, Fee, and Benefits Index",
+      "path": "data/us-credit-card-apr-fee-index-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "homepage": "https://ccdeck.com/guides/us-credit-card-apr-fee-index-2026/",
+      "schema": {
+        "fields": [
+          { "name": "slug", "type": "string" },
+          { "name": "card_name", "type": "string" },
+          { "name": "issuer", "type": "string" },
+          { "name": "card_type", "type": "string" },
+          { "name": "annual_fee_usd", "type": "number" },
+          { "name": "apr_purchase_min_pct", "type": "number" },
+          { "name": "apr_purchase_max_pct", "type": "number" },
+          { "name": "foreign_transaction_fee_pct", "type": "number" },
+          { "name": "prequal_method", "type": "string" },
+          { "name": "has_lounge_access", "type": "string" },
+          { "name": "credit_score_band", "type": "string" },
+          { "name": "data_current_as_of", "type": "date" },
+          { "name": "ccdeck_url", "type": "string", "format": "uri" },
+          { "name": "issuer_product_url", "type": "string", "format": "uri" },
+          { "name": "issuer_pricing_terms_url", "type": "string", "format": "uri" }
+        ]
+      }
+    },
+    {
+      "name": "authorized-user-reporting-by-bank",
+      "title": "Authorized User Credit Bureau Reporting by Provider",
+      "path": "data/authorized-user-reporting-by-bank.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "homepage": "https://ccdeck.com/guides/authorized-user-credit-reporting-by-bank/",
+      "schema": {
+        "fields": [
+          { "name": "issuer_slug", "type": "string" },
+          { "name": "issuer_name", "type": "string" },
+          { "name": "cards_tracked", "type": "integer" },
+          { "name": "policy_code", "type": "string" },
+          { "name": "policy_label", "type": "string" },
+          { "name": "free_au_cards", "type": "integer" },
+          { "name": "paid_au_examples", "type": "string" },
+          { "name": "policy_notes", "type": "string" },
+          { "name": "ccdeck_issuer_url", "type": "string", "format": "uri" },
+          { "name": "source_url", "type": "string", "format": "uri" }
+        ]
+      }
+    },
+    {
+      "name": "airport-lounge-and-tsa-precheck-credits",
+      "title": "Airport Lounge Access and TSA PreCheck / Global Entry Credits",
+      "path": "data/airport-lounge-and-tsa-precheck-credits.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "homepage": "https://ccdeck.com/guides/credit-card-airport-lounge-and-tsa-precheck-credits/",
+      "schema": {
+        "fields": [
+          { "name": "dataset_section", "type": "string" },
+          { "name": "slug", "type": "string" },
+          { "name": "card_name", "type": "string" },
+          { "name": "issuer", "type": "string" },
+          { "name": "card_type", "type": "string" },
+          { "name": "annual_fee_usd", "type": "number" },
+          { "name": "networks_or_credit_title", "type": "string" },
+          { "name": "credit_amount_usd", "type": "number" },
+          { "name": "visit_limits", "type": "string" },
+          { "name": "includes_nexus", "type": "string" },
+          { "name": "includes_clear", "type": "string" },
+          { "name": "policy_or_terms_summary", "type": "string" },
+          { "name": "ccdeck_url", "type": "string", "format": "uri" }
+        ]
+      }
+    },
+    {
+      "name": "elevated-credit-card-welcome-offers",
+      "title": "Elevated Credit Card Welcome Offers",
+      "path": "data/elevated-credit-card-welcome-offers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "homepage": "https://ccdeck.com/guides/elevated-credit-card-welcome-offers/",
+      "schema": {
+        "fields": [
+          { "name": "slug", "type": "string" },
+          { "name": "card_name", "type": "string" },
+          { "name": "issuer", "type": "string" },
+          { "name": "segment", "type": "string" },
+          { "name": "annual_fee_usd", "type": "number" },
+          { "name": "annual_fee_waived_first_year", "type": "string" },
+          { "name": "bonus_amount", "type": "number" },
+          { "name": "bonus_currency", "type": "string" },
+          { "name": "spend_requirement_usd", "type": "number" },
+          { "name": "window_months", "type": "integer" },
+          { "name": "estimated_bonus_value_usd", "type": "number" },
+          { "name": "first_year_net_usd", "type": "number" },
+          { "name": "offer_notes", "type": "string" },
+          { "name": "ccdeck_url", "type": "string", "format": "uri" },
+          { "name": "issuer_product_url", "type": "string", "format": "uri" }
+        ]
+      }
+    },
+    {
+      "name": "eligibility-and-prequalification-by-bank",
+      "title": "Soft-Pull Pre-Qualification and Welcome-Offer Eligibility Rules",
+      "path": "data/eligibility-and-prequalification-by-bank.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "homepage": "https://ccdeck.com/guides/credit-card-eligibility-and-prequalification-by-bank/",
+      "schema": {
+        "fields": [
+          { "name": "slug", "type": "string" },
+          { "name": "card_name", "type": "string" },
+          { "name": "issuer", "type": "string" },
+          { "name": "annual_fee_usd", "type": "number" },
+          { "name": "prequal_method", "type": "string" },
+          { "name": "credit_score_band", "type": "string" },
+          { "name": "welcome_bonus_eligibility_disclosure", "type": "string" },
+          { "name": "ccdeck_url", "type": "string", "format": "uri" },
+          { "name": "issuer_source_url", "type": "string", "format": "uri" }
+        ]
+      }
+    },
+    {
+      "name": "rental-car-and-cell-phone-protection",
+      "title": "Credit Card Rental Car CDW and Cell Phone Protection",
+      "path": "data/rental-car-and-cell-phone-protection.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "homepage": "https://ccdeck.com/guides/credit-card-rental-car-insurance-and-cell-phone-protection/",
+      "schema": {
+        "fields": [
+          { "name": "protection_type", "type": "string" },
+          { "name": "slug", "type": "string" },
+          { "name": "card_name", "type": "string" },
+          { "name": "issuer", "type": "string" },
+          { "name": "annual_fee_usd", "type": "number" },
+          { "name": "coverage_tier", "type": "string" },
+          { "name": "claim_or_incident_cap_usd", "type": "number" },
+          { "name": "deductible_usd", "type": "number" },
+          { "name": "claims_per_year", "type": "integer" },
+          { "name": "notes", "type": "string" },
+          { "name": "ccdeck_url", "type": "string", "format": "uri" }
+        ]
+      }
+    }
+  ]
+}

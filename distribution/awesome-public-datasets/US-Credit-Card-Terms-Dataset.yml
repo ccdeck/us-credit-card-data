@@ -1,0 +1,38 @@
+---
+title: U.S. Credit Card Terms, Fees, and Benefits Datasets (ccdeck)
+homepage: https://github.com/ccdeck/us-credit-card-data
+category: Finance
+description: Structured CSV datasets of U.S. credit card annual fees, variable purchase APR ranges, foreign transaction fees, authorized-user credit bureau reporting policies, airport lounge access and TSA PreCheck/Global Entry credits, elevated welcome offers, soft-pull pre-qualification methods, and rental-car CDW and cell-phone protections. Extracted from card provider disclosures with per-card source URLs and synced weekly via GitHub Actions. Licensed under CC BY 4.0.
+version: 1.0.0
+keywords: credit cards, personal finance, apr, annual fee, us banking, schumer box, consumer finance, tabular, csv.
+image:
+temporal: 2026-present
+spatial: US
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification:
+data_quality: true
+data_dictionary: https://github.com/ccdeck/us-credit-card-data/blob/main/datapackage.json
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: ccdeck
+    web: https://ccdeck.com
+organization:
+  - name: ccdeck
+    web: https://ccdeck.com
+issued_time: 2026.12
+sources:
+  - name: APR, Fee, and Benefits Index (CSV)
+    access_url: https://raw.githubusercontent.com/ccdeck/us-credit-card-data/main/data/us-credit-card-apr-fee-index-2026.csv
+  - name: Authorized User Reporting by Provider (CSV)
+    access_url: https://raw.githubusercontent.com/ccdeck/us-credit-card-data/main/data/authorized-user-reporting-by-bank.csv
+  - name: Airport Lounge and TSA PreCheck Credits (CSV)
+    access_url: https://raw.githubusercontent.com/ccdeck/us-credit-card-data/main/data/airport-lounge-and-tsa-precheck-credits.csv
+  - name: Elevated Welcome Offers (CSV)
+    access_url: https://raw.githubusercontent.com/ccdeck/us-credit-card-data/main/data/elevated-credit-card-welcome-offers.csv
+  - name: Eligibility and Pre-Qualification Rules (CSV)
+    access_url: https://raw.githubusercontent.com/ccdeck/us-credit-card-data/main/data/eligibility-and-prequalification-by-bank.csv
+  - name: Rental Car CDW and Cell Phone Protection (CSV)
+    access_url: https://raw.githubusercontent.com/ccdeck/us-credit-card-data/main/data/rental-car-and-cell-phone-protection.csv

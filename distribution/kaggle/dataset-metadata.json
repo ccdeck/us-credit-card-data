@@ -1,0 +1,18 @@
+{
+  "title": "U.S. Credit Card Terms, Fees, and Benefits",
+  "id": "REPLACE_WITH_KAGGLE_USERNAME/us-credit-card-terms-and-fees",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "subtitle": "Structured CSV datasets of U.S. credit card APRs, fees, lounge access, protections, and eligibility rules",
+  "description": "Six structured CSV datasets covering U.S. credit card annual fees, variable purchase APR ranges, foreign transaction fees, authorized-user bureau reporting policies, airport lounge access and TSA PreCheck/Global Entry credits, elevated welcome offers, soft-pull pre-qualification rules, and rental-car CDW and cell-phone protections. Sourced directly from card provider disclosures and maintained at https://ccdeck.com/guides/ (GitHub mirror: https://github.com/ccdeck/us-credit-card-data). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/.",
+  "keywords": [
+    "finance",
+    "banking",
+    "personal finance",
+    "credit cards",
+    "tabular"
+  ]
+}

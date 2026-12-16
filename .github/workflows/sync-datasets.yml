@@ -1,0 +1,39 @@
+name: Sync U.S. Credit Card Datasets
+
+on:
+  schedule:
+    - cron: "0 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync CSV datasets from ccdeck.com
+        run: node scripts/sync.mjs
+
+      - name: Verify CSV schemas and checksums
+        run: node scripts/sync.mjs --check
+
+      - name: Commit updated datasets if changed
+        run: |
+          if [ -n "$(git status --porcelain data/ MANIFEST.json)" ]; then
+            git config user.name "ccdeck-bot"
+            git config user.email "support@ccdeck.com"
+            git add data/ MANIFEST.json
+            git commit -m "Sync U.S. credit card datasets ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No dataset changes detected."
+          fi
