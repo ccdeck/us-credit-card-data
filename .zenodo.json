@@ -1,0 +1,34 @@
+{
+  "title": "U.S. Credit Card Terms, Fees, and Benefits Datasets (ccdeck)",
+  "upload_type": "dataset",
+  "description": "Six structured CSV datasets of U.S. credit card annual fees, variable purchase APR ranges, foreign transaction fees, authorized-user credit bureau reporting policies, airport lounge access and trusted-traveler credits, elevated welcome offers, soft-pull pre-qualification methods, and rental-car CDW and cell-phone protections. Sourced directly from card provider disclosures and maintained at https://ccdeck.com/guides/.",
+  "creators": [
+    {
+      "name": "ccdeck",
+      "affiliation": "ccdeck.com"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "credit cards",
+    "personal finance",
+    "APR",
+    "annual fees",
+    "U.S. banking",
+    "Schumer box",
+    "open data",
+    "CSV"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ccdeck.com/guides/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://ccdeck.com/methodology/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    }
+  ]
+}
